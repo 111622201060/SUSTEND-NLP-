@@ -1,0 +1,157 @@
+Transcript,Summary,Sentiment
+"Customer: Hi, I was trying to book a yoga class slot for tomorrow evening, but my payment kept failing. I tried three times!
+Agent: I'm sorry to hear that. Let me check your account. Can you confirm your email?
+Customer: It's john.doe@email.com. This is really frustrating, I need this class.
+Agent: Okay, I see the issue. There was a temporary glitch. I've manually booked you for 6 PM. No charge for the trouble.
+Customer: Oh, thank you so much! That's a relief.",Error generating summary.,Error
+"Customer: My order hasn’t arrived and it’s been 2 weeks!
+Agent: I’m so sorry. Let me track it for you...
+Customer: I’m really disappointed. I needed this for my event.
+Agent: We’ll rush a replacement and refund shipping.
+Customer: Okay, thank you. That helps.","The customer reported that their order had not arrived after 2 weeks and expressed disappointment due to needing it for an event. The agent apologized, tracked the order, and offered a replacement and refund for shipping. The customer appreciated the solution and accepted the agent's offer.",Positive
+"Customer: Hi, I ordered a laptop last week but it hasn’t been delivered yet. Can you check the status?
+
+Agent: Sure, could you please provide me with your order ID?
+
+Customer: Yes, it’s #45829.
+
+Agent: Thank you. I see here that your order was shipped on the 10th, but the courier faced a delay due to bad weather. The new estimated delivery date is the 15th.
+
+Customer: That’s frustrating, I really needed it for work.
+
+Agent: I completely understand your concern. As an apology, I can issue a ₹500 voucher for your next purchase.
+
+Customer: Okay, I appreciate that. Please make sure it actually arrives by the 15th.
+
+Agent: Absolutely, I’ll also mark your order for priority tracking. You’ll get SMS updates as well.
+
+Customer: Great, thank you for the help.
+
+Agent: You’re most welcome. Is there anything else I can assist you with today?
+
+Customer: No, that’s all.","Here's a summary of the customer call transcript:
+
+The customer reported that their laptop order (#45829) had not been delivered yet, and the agent checked the status, finding that the courier faced a delay due to bad weather. The agent apologized and issued a ₹500 voucher for the customer's next purchase, also marking the order for priority tracking to ensure timely delivery by the 15th. The customer appreciated the assistance and was satisfied with the resolution.",Positive
+"Customer: Hi, I ordered a laptop last week but it hasn’t been delivered yet. Can you check the status?
+
+Agent: Sure, could you please provide me with your order ID?
+
+Customer: Yes, it’s #45829.
+
+Agent: Thank you. I see here that your order was shipped on the 10th, but the courier faced a delay due to bad weather. The new estimated delivery date is the 15th.
+
+Customer: That’s frustrating, I really needed it for work.
+
+Agent: I completely understand your concern. As an apology, I can issue a ₹500 voucher for your next purchase.
+
+Customer: Okay, I appreciate that. Please make sure it actually arrives by the 15th.
+
+Agent: Absolutely, I’ll also mark your order for priority tracking. You’ll get SMS updates as well.
+
+Customer: Great, thank you for the help.
+
+Agent: You’re most welcome. Is there anything else I can assist you with today?
+
+Customer: No, that’s all.","Here's a summary of the customer call transcript:
+
+A customer reported that their laptop order (#45829) had not been delivered yet, despite being shipped on the 10th. The agent apologized for the delay due to bad weather and provided a new estimated delivery date of the 15th, also offering a ₹500 voucher as an apology. The agent prioritized the order for tracking and ensured the customer would receive SMS updates.",Positive
+"Customer: This is ridiculous. My internet has been down for two days and nobody is fixing it.
+
+Agent: I’m really sorry to hear that. Let me check your account details.
+
+Customer: I’ve already called twice, and all I get are empty promises. I pay every month on time!
+
+Agent: I understand your frustration. A technician is scheduled for tomorrow morning.
+
+Customer: Tomorrow? That’s unacceptable. I needed it yesterday for my work meetings.
+
+Agent: I apologize again. I’ll escalate your case to make sure it’s handled with priority.
+
+Customer: I hope so, because this service has been nothing but a headache.",The customer's internet service has been down for two days and they're frustrated with the lack of resolution. An agent apologized and scheduled a technician to visit the customer's location the next morning. The agent also escalated the case to prioritize the issue and address the customer's concerns.,Negative
+"Customer: Hi, I’d like to update my shipping address for my recent order.
+
+Agent: Of course. Could you provide me with your order ID, please?
+
+Customer: It’s #67291.
+
+Agent: Thank you. I’ve updated the address to the new one you provided. The order will be delivered there.
+
+Customer: Great, that’s all I needed.
+
+Agent: Happy to help!","The customer updated their shipping address for order #67291, providing the correct order ID to the agent. The agent successfully updated the address, and the order will now be delivered to the new location. The customer's issue was resolved, and they were satisfied with the service.",Positive
+"Customer: Hi, I’d like to update my shipping address for my recent order.
+
+Agent: Of course. Could you provide me with your order ID, please?
+
+Customer: It’s #67291.
+
+Agent: Thank you. I’ve updated the address to the new one you provided. The order will be delivered there.
+
+Customer: Great, that’s all I needed.
+
+Agent: Happy to help!","The customer updated their shipping address for order #67291, providing the new address to the agent. The agent successfully updated the address and confirmed the order will be delivered to the new location. The customer's issue was resolved, and they thanked the agent for their assistance.",Positive
+"Customer: Hi, I’d like to update my shipping address for my recent order.
+
+Agent: Of course. Could you provide me with your order ID, please?
+
+Customer: It’s #67291.
+
+Agent: Thank you. I’ve updated the address to the new one you provided. The order will be delivered there.
+
+Customer: Great, that’s all I needed.
+
+Agent: Happy to help!",Error: unhashable type: 'dict',Error
+"Customer: Hi, I was charged twice for my subscription.
+
+Agent: I’m sorry about that. Could you share the last four digits of your card?
+
+Customer: 3021.
+
+Agent: Thank you. I’ve confirmed the duplicate charge. I’ll issue a refund within 3–5 business days.
+
+Customer: Perfect, thanks for resolving it quickly.
+
+Agent: My pleasure!",Error: unhashable type: 'dict',Error
+"Customer: Hi, I was charged twice for my subscription.
+
+Agent: I’m sorry about that. Could you share the last four digits of your card?
+
+Customer: 3021.
+
+Agent: Thank you. I’ve confirmed the duplicate charge. I’ll issue a refund within 3–5 business days.
+
+Customer: Perfect, thanks for resolving it quickly.
+
+Agent: My pleasure!","The customer service agent resolved a duplicate charge issue by confirming the customer's card information and issuing a refund within 3-5 business days. The customer's problem was resolved quickly, and they expressed satisfaction with the agent's service.",Positive
+"Customer: Hi, I just received my order, and everything looks great. Thanks for the fast delivery!
+
+Agent: That’s wonderful to hear! We’re glad you’re happy with your purchase.
+
+Customer: Yes, I’ll definitely order again.
+
+Agent: We look forward to serving you next time. Have a great day!","The customer received their order and was satisfied with the fast delivery, expressing appreciation for the service. The agent confirmed the customer's satisfaction and thanked them for their loyalty, ending the call on a positive note.",Positive
+"Customer: I’m really disappointed. My order arrived late and the product was damaged.
+
+Agent: I’m very sorry to hear that. Could you share your order number so I can look into it?
+
+Customer: It’s #98213. Honestly, this isn’t the first time I’ve had an issue with your service.
+
+Agent: I completely understand your frustration. I’ll arrange a replacement right away and report this to our logistics team.
+
+Customer: I hope it doesn’t happen again, because it’s very inconvenient.","The customer reported a late and damaged order, and the agent apologized, located the order, and arranged a replacement. The agent also reported the issue to the logistics team to prevent future occurrences.",Negative
+"Customer: Hi, I just wanted to say your support team was very helpful with my last issue.
+
+Agent: Thank you so much for the feedback! We’re glad we could assist.
+
+Customer: Yes, everything is working perfectly now.
+
+Agent: That’s great to hear! We’re always here if you need us again.","The customer expressed satisfaction with the previous support team's assistance, and the issue was successfully resolved. The agent acknowledged the customer's feedback and offered continued support for any future needs.",Positive
+"ustomer: I’ve been waiting for my refund for three weeks, and nothing has happened.
+
+Agent: I’m sorry for the delay. Let me check the status for you.
+
+Customer: This is unacceptable. I was told it would only take 5 business days.
+
+Agent: I understand your frustration. I’ll escalate this to the billing team right away.
+
+Customer: Please do, because this has been a terrible experience so far.",The customer service agent apologized for the delay and escalated the issue to the billing team to resolve the customer's refund issue. The agent's action aimed to address the customer's frustration and provide a timely resolution to the refund delay.,Negative
